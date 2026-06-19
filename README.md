@@ -4,7 +4,7 @@
     <img alt="Microchip Logo." src="images/microchip_logo_black_red.png">
 </picture> 
 
-## %repoDescritpion%
+## curiosityboard 33ak512mps512 pwmexample quad motor control
 
 Board Image if any.
 
