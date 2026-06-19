@@ -4,21 +4,21 @@
    "content":{
       "metaDataVersion":"1.3.0",
       "name":"com.microchip.mplabx.project.curiosityboard-33ak512mps512-pwmexample-quad-motor-control",
-      "version":"x.x.x",
-      "displayName":"xxxxxxxxxxxxxxx",
+      "version":"1.0.0",
+      "displayName":"dsPIC33AK PWM Peripheral Example for Quad Motor Control using Sync PCI Feature",
       "projectName":"curiosityboard-33ak512mps512-pwmexample-quad-motor-control",
-      "shortDescription":"xxxxxxxxxxxxxxx",
+      "shortDescription":"PWM Peripheral Example for Quad Motor Control using Sync PCI Feature",
       "ide":{
          "name":"MPLABX",
-         "semverRange":">=5.40.0"
+         "semverRange":">=6.30"
       },
       "compiler":{
-         "name":"XC16",
-         "semverRange":"^1.50.0"
+         "name":"XC-DSC",
+         "semverRange":">=3.31.01"
       },
       "dfp":{
-         "name":"xxxxxxxxxxxxxxx",
-         "semverRange":">=x.x.x"
+         "name":"dsPIC33AK-MP_DFP",
+         "semverRange":"=1.3.185"
       },
 	  "configurator": {
          "name": "MCC",
@@ -30,13 +30,16 @@
          "content":{
             "metaDataVersion":"1.0.0",
             "category":"com.microchip.device",
-            "name":"xxxxxxxxxxxxxxx",
+            "name":"dsPIC33AK512MPS512",
             "versionRange":"*"
          }
       },
       "keywords":[
-         "GPIO",
-         "UART"
+         "PWM",
+         "Motor Control",
+         "PMSM",
+         "FOC",
+         "dsPIC"
       ]
    }
 }
